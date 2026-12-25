@@ -31,25 +31,25 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "typescript": "catalog:",
     "vite": "catalog:"
   },
   "packageManager": "bun@1.4.5",
   "catalog": {
-    "@penpot/plugin-styles": "1.6.0",
-    "@penpot/plugin-types": "1.6.0",
+    "@penpot/plugin-styles": "1.7.0",
+    "@penpot/plugin-types": "1.7.0",
     "@solidjs/vite-plugin": "^3.0.1",
-    "@solidjs/web": "^2.0.3",
+    "@solidjs/web": "^2.0.6",
     "@types/d3-scale": "^4.0.9",
     "@types/d3-shape": "^3.2.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "d3-scale": "^4.0.3",
     "d3-shape": "^3.2.1",
     "qr-code-styling": "^1.9.2",
-    "solid-js": "^2.0.3",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "solid-js": "^2.0.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }
