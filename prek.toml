@@ -1,4 +1,4 @@
-minimum_prek_version = "0.5.11"
+minimum_prek_version = "0.6.0"
 
 exclude = { glob = ["LICENSE", "mise.lock", "bun.lock"] }
 
@@ -24,7 +24,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/python-jsonschema/check-jsonschema"
-rev = "a76b92851fc9eede9f9bc4073eb55202f34eb0df"  # frozen: 0.39.0
+rev = "5cd68003238a7d47422b94d96a5fa492667cc92c"  # frozen: 0.40.0
 hooks = [
   { id = "check-github-actions", priority = 10 },
   { id = "check-github-workflows", priority = 10 },
@@ -34,7 +34,7 @@ hooks = [
 # zizmor detects security vulnerabilities in GitHub Actions workflows
 [[repos]]
 repo = "https://github.com/zizmorcore/zizmor-pre-commit"
-rev = "06a39750ec31860bb44f2acf67182c40016cd1e7"  # frozen: v1.32.0
+rev = "c7d31dc612dffdd4d3b2f2b88b9660d3ab057ee8"  # frozen: v1.33.1
 hooks = [
   { id = "zizmor", args = ["--no-progress", "--fix=unsafe-only"], priority = 3 },
 ]
